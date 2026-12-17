@@ -21,6 +21,7 @@ title: "The Chronicles"
 <div class="ornate-head">⸻ Campaign 2 — Session Chronicles ⸻</div>
 
 <div class="shelf">
+<a class="shelf-card" href="story/sessions/campaign-2/campaign-2---session-02-(12-15)"><span class="shelf-num">Session 2</span><span class="shelf-note">12-15</span><span class="shelf-line">At the castle gala, a stolen chocolate nearly starts a fight.</span></a>
 <a class="shelf-card" href="story/sessions/campaign-2/campaign-2---session-01-(08-09)"><span class="shelf-num">Session 1</span><span class="shelf-note">08-09</span><span class="shelf-line">Gio not in attendance, so no Garrick.</span></a>
 </div>
 
